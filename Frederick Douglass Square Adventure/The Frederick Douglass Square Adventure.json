@@ -1,7 +1,7 @@
 {
   "firstLayout": "Main Menu",
   "gdVersion": {
-    "build": 249,
+    "build": 266,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -81,7 +81,6 @@
     "authorUsernames": [],
     "categories": [],
     "playableDevices": [
-      "mobile",
       "mobile"
     ],
     "extensionProperties": [],
@@ -1529,6 +1528,102 @@
         "preloadAsSound": true,
         "preloadInCache": false,
         "userAdded": false
+      },
+      {
+        "file": "assets/objects/puzzle_pieces/png/puzzle_piece_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/objects/puzzle_pieces/png/puzzle_piece_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/objects/puzzle_pieces/png/puzzle_piece_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/objects/puzzle_pieces/png/puzzle_piece_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/objects/puzzle_pieces/png/puzzle_piece_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/objects/puzzle_pieces/png/puzzle_piece_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/objects/puzzle_pieces/png/puzzle_piece_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/objects/puzzle_pieces/png/puzzle_piece_6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/objects/puzzle_pieces/png/puzzle_piece_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/objects/puzzle_pieces/png/puzzle_piece_4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/objects/puzzle_pieces/png/puzzle_piece_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/objects/puzzle_pieces/png/puzzle_piece_5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/objects/puzzle_pieces/png/puzzle_piece_7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/objects/puzzle_pieces/png/puzzle_piece_7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/objects/puzzle_pieces/png/puzzle_piece_8.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/objects/puzzle_pieces/png/puzzle_piece_8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/objects/puzzle_pieces/png/puzzle_piece_9.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/objects/puzzle_pieces/png/puzzle_piece_9.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/objects/puzzle_pieces/png/puzzle_piece_10.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/objects/puzzle_pieces/png/puzzle_piece_10.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/objects/puzzle_pieces/png/puzzle_piece_11.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/objects/puzzle_pieces/png/puzzle_piece_11.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/objects/puzzle_pieces/png/puzzle_piece_12.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/objects/puzzle_pieces/png/puzzle_piece_12.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -1840,6 +1935,11 @@
       "name": "deviceSupportsTouchscreen",
       "type": "boolean",
       "value": false
+    },
+    {
+      "name": "PlacedCount",
+      "type": "number",
+      "value": 0
     }
   ],
   "layouts": [

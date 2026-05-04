@@ -1,6 +1,7 @@
 {
   "author": "",
   "category": "Advanced",
+  "dimension": "",
   "extensionNamespace": "",
   "fullName": "Object picking tools",
   "gdevelopVersion": ">=5.5.222",
@@ -954,6 +955,59 @@
       "objectGroups": []
     }
   ],
+  "eventsFunctionsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "functionName": "UnpickAction"
+      },
+      {
+        "functionName": "UnpickCondition"
+      },
+      {
+        "functionName": "PickLowestZAction"
+      },
+      {
+        "functionName": "PickLowestZCondition"
+      },
+      {
+        "functionName": "PickHighestZAction"
+      },
+      {
+        "functionName": "PickHighestZCondition"
+      },
+      {
+        "functionName": "PickLowestVariableValueAction"
+      },
+      {
+        "functionName": "PickLowestVariableValueCondition"
+      },
+      {
+        "functionName": "PickHighestVariableValueAction"
+      },
+      {
+        "functionName": "PickHighestVariableValueCondition"
+      },
+      {
+        "functionName": "PickFirstAction"
+      },
+      {
+        "functionName": "PickFirstCondition"
+      },
+      {
+        "functionName": "PickLastAction"
+      },
+      {
+        "functionName": "PickLastCondition"
+      },
+      {
+        "functionName": "PickNthAction"
+      },
+      {
+        "functionName": "PickNthCondition"
+      }
+    ]
+  },
   "eventsBasedBehaviors": [],
   "eventsBasedObjects": []
 }

@@ -22,7 +22,8 @@
     "snap": true,
     "zoomFactor": 0.7370816317994044,
     "windowMask": false,
-    "selectedLayer": "Main Menu"
+    "selectedLayer": "Main Menu",
+    "gameEditorMode": "instances-editor"
   },
   "objectsGroups": [],
   "variables": [],

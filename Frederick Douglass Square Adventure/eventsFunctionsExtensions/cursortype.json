@@ -1,6 +1,7 @@
 {
   "author": "@Bouh, @arthuro555",
   "category": "User interface",
+  "dimension": "",
   "extensionNamespace": "",
   "fullName": "Cursor type",
   "gdevelopVersion": ">=5.5.222",
@@ -184,12 +185,29 @@
       "objectGroups": []
     }
   ],
+  "eventsFunctionsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "functionName": "ChangeCursorType"
+      },
+      {
+        "functionName": "DoChangeCursorType"
+      },
+      {
+        "functionName": "onScenePreEvents"
+      }
+    ]
+  },
   "eventsBasedBehaviors": [
     {
       "description": "Change the cursor appearence when the object is hovered (on Windows, macOS or Linux).",
       "fullName": "Custom cursor when hovered",
+      "helpPath": "",
+      "iconUrl": "",
       "name": "CursorHover",
       "objectType": "",
+      "previewIconUrl": "",
       "eventsFunctions": [
         {
           "fullName": "",
@@ -274,6 +292,14 @@
           "objectGroups": []
         }
       ],
+      "eventsFunctionsFolderStructure": {
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "functionName": "doStepPostEvents"
+          }
+        ]
+      },
       "propertyDescriptors": [
         {
           "value": "default",
@@ -425,7 +451,14 @@
           "name": "CursorType"
         }
       ],
-      "sharedPropertyDescriptors": []
+      "propertiesFolderStructure": {
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "propertyName": "CursorType"
+          }
+        ]
+      }
     }
   ],
   "eventsBasedObjects": []

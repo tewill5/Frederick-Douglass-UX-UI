@@ -9,7 +9,7 @@
   "title": "",
   "v": 209,
   "uiSettings": {
-    "grid": true,
+    "grid": false,
     "gridType": "rectangular",
     "gridWidth": 16,
     "gridHeight": 16,
@@ -19,22 +19,16 @@
     "gridOffsetZ": 0,
     "gridColor": 10401023,
     "gridAlpha": 0.8,
-    "snap": true,
-    "zoomFactor": 0.5653158055126387,
+    "snap": false,
+    "zoomFactor": 0.737081631799415,
     "windowMask": false,
-    "selectedLayer": "Tutorial"
+    "selectedLayer": "Tutorial",
+    "gameEditorMode": "instances-editor"
   },
   "objectsGroups": [
     {
       "name": "Slideable",
-      "objects": [
-        {
-          "name": "PhotoScrap"
-        },
-        {
-          "name": "BlankSpace"
-        }
-      ]
+      "objects": []
     }
   ],
   "variables": [
@@ -73,6 +67,11 @@
       "name": "GamePaused",
       "type": "boolean",
       "value": false
+    },
+    {
+      "name": "Variable",
+      "type": "number",
+      "value": 0
     }
   ],
   "instances": [
@@ -86,7 +85,7 @@
       "persistentUuid": "2278be2c-5df6-4464-8861-882655a0a21a",
       "width": 0,
       "x": 0,
-      "y": 0,
+      "y": -16,
       "zOrder": 5,
       "numberProperties": [],
       "stringProperties": [],
@@ -231,8 +230,8 @@
       "name": "PopupBackground",
       "persistentUuid": "1bedefeb-807a-4475-aaf5-f007009427b0",
       "width": 960,
-      "x": 160,
-      "y": 100,
+      "x": 149,
+      "y": 129,
       "zOrder": 7,
       "numberProperties": [],
       "stringProperties": [],
@@ -248,8 +247,8 @@
       "name": "TutorialText",
       "persistentUuid": "23d4c23e-f696-4bf3-9c6e-3c0278ed6d63",
       "width": 832,
-      "x": 224,
-      "y": 368,
+      "x": 222,
+      "y": 426,
       "zOrder": 13,
       "numberProperties": [],
       "stringProperties": [],
@@ -266,7 +265,7 @@
       "persistentUuid": "5ce8f187-69c1-4765-a13e-4f972a483b44",
       "width": 896,
       "x": 192,
-      "y": 150,
+      "y": 208,
       "zOrder": 14,
       "numberProperties": [],
       "stringProperties": [],
@@ -281,8 +280,8 @@
       "name": "StartButton",
       "persistentUuid": "0c5d8b4d-1491-4ea8-abe1-ace6a9815e5e",
       "width": 0,
-      "x": 512,
-      "y": 512,
+      "x": 499,
+      "y": 546,
       "zOrder": 15,
       "numberProperties": [],
       "stringProperties": [],
@@ -326,15 +325,48 @@
       "angle": 0,
       "customSize": true,
       "depth": 1,
-      "height": 203,
+      "height": 196,
       "keepRatio": true,
       "layer": "Puzzle",
       "name": "PhotoScrap",
-      "persistentUuid": "de12f0ac-e830-4388-929b-de620add3620",
-      "width": 114,
-      "x": 591,
-      "y": 64,
+      "persistentUuid": "4250fa1e-e82e-4d35-89f7-3787a1b3b766",
+      "width": 196,
+      "x": -11,
+      "y": 96,
       "zOrder": 19,
+      "numberProperties": [],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "CorrectY",
+          "type": "number",
+          "value": 192
+        },
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "CorrectX",
+          "type": "number",
+          "value": 544
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "keepRatio": true,
+      "layer": "Puzzle",
+      "name": "PhotoScrap",
+      "persistentUuid": "ceefbf41-a255-4a06-9165-b10fa559c41b",
+      "width": 196,
+      "x": 112,
+      "y": 96,
+      "zOrder": 20,
       "numberProperties": [
         {
           "name": "animation",
@@ -344,12 +376,17 @@
       "stringProperties": [],
       "initialVariables": [
         {
-          "name": "targetX",
+          "name": "CorrectY",
           "type": "number",
-          "value": 1
+          "value": 192
         },
         {
-          "name": "instanceNumber",
+          "name": "CorrectX",
+          "type": "number",
+          "value": 624
+        },
+        {
+          "name": "PieceIndex",
           "type": "number",
           "value": 1
         }
@@ -359,15 +396,394 @@
       "angle": 0,
       "customSize": true,
       "depth": 1,
-      "height": 203,
+      "height": 196,
       "keepRatio": true,
       "layer": "Puzzle",
-      "name": "BlankSpace",
-      "persistentUuid": "6ea19dd2-3214-4f9d-9cb5-99e36b580d8d",
-      "width": 114,
-      "x": 477,
-      "y": 64,
+      "name": "PhotoScrap",
+      "persistentUuid": "0c4a4c23-09d3-4d21-b21f-95503482e4ab",
+      "width": 196,
+      "x": 236,
+      "y": 96,
       "zOrder": 20,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 2
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "CorrectX",
+          "type": "number",
+          "value": 704
+        },
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 2
+        },
+        {
+          "name": "CorrectY",
+          "type": "number",
+          "value": 192
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "keepRatio": true,
+      "layer": "Puzzle",
+      "name": "PhotoScrap",
+      "persistentUuid": "a3b10409-7e3d-48ea-b880-47567caef173",
+      "width": 196,
+      "x": 112,
+      "y": 219,
+      "zOrder": 20,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 4
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "CorrectX",
+          "type": "number",
+          "value": 624
+        },
+        {
+          "name": "CorrectY",
+          "type": "number",
+          "value": 272
+        },
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "keepRatio": true,
+      "layer": "Puzzle",
+      "name": "PhotoScrap",
+      "persistentUuid": "67a7fa16-1caa-468c-93ea-fc64f7f020dc",
+      "width": 196,
+      "x": -11,
+      "y": 466,
+      "zOrder": 20,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 9
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "CorrectX",
+          "type": "number",
+          "value": 544
+        },
+        {
+          "name": "CorrectY",
+          "type": "number",
+          "value": 432
+        },
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 9
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "keepRatio": true,
+      "layer": "Puzzle",
+      "name": "PhotoScrap",
+      "persistentUuid": "b002c0fe-1922-4951-b8c9-bd9025f8dde5",
+      "width": 196,
+      "x": 236,
+      "y": 219,
+      "zOrder": 20,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 5
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "CorrectX",
+          "type": "number",
+          "value": 704
+        },
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 5
+        },
+        {
+          "name": "CorrectY",
+          "type": "number",
+          "value": 272
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "keepRatio": true,
+      "layer": "Puzzle",
+      "name": "PhotoScrap",
+      "persistentUuid": "b4ffc9f4-7575-4e31-af27-31caf67c2082",
+      "width": 196,
+      "x": -11,
+      "y": 342,
+      "zOrder": 20,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 6
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 6
+        },
+        {
+          "name": "CorrectY",
+          "type": "number",
+          "value": 352
+        },
+        {
+          "name": "CorrectX",
+          "type": "number",
+          "value": 544
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "keepRatio": true,
+      "layer": "Puzzle",
+      "name": "PhotoScrap",
+      "persistentUuid": "7440080a-7c5b-45c1-b7ef-45c38c3cb2b1",
+      "width": 196,
+      "x": 112,
+      "y": 466,
+      "zOrder": 20,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 10
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "CorrectX",
+          "type": "number",
+          "value": 624
+        },
+        {
+          "name": "CorrectY",
+          "type": "number",
+          "value": 432
+        },
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "keepRatio": true,
+      "layer": "Puzzle",
+      "name": "PhotoScrap",
+      "persistentUuid": "d9ecb251-5459-40e4-9f5f-8a0b3826459b",
+      "width": 196,
+      "x": 236,
+      "y": 466,
+      "zOrder": 20,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 11
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "CorrectY",
+          "type": "number",
+          "value": 432
+        },
+        {
+          "name": "CorrectX",
+          "type": "number",
+          "value": 704
+        },
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 11
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "keepRatio": true,
+      "layer": "Puzzle",
+      "name": "PhotoScrap",
+      "persistentUuid": "f02b2b3f-45a8-429b-bd98-9842c2b76f03",
+      "width": 196,
+      "x": -11,
+      "y": 219,
+      "zOrder": 20,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 3
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "CorrectY",
+          "type": "number",
+          "value": 272
+        },
+        {
+          "name": "CorrectX",
+          "type": "number",
+          "value": 544
+        },
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "keepRatio": true,
+      "layer": "Puzzle",
+      "name": "PhotoScrap",
+      "persistentUuid": "50f5b21b-5946-49f4-8668-4034779ac9ef",
+      "width": 196,
+      "x": 112,
+      "y": 342,
+      "zOrder": 20,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 7
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "CorrectX",
+          "type": "number",
+          "value": 624
+        },
+        {
+          "name": "CorrectY",
+          "type": "number",
+          "value": 352
+        },
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 7
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "keepRatio": true,
+      "layer": "Puzzle",
+      "name": "PhotoScrap",
+      "persistentUuid": "9bf932a9-2109-4b79-b049-d0bc6e8df3bc",
+      "width": 196,
+      "x": 236,
+      "y": 342,
+      "zOrder": 20,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 8
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "CorrectX",
+          "type": "number",
+          "value": 704
+        },
+        {
+          "name": "CorrectY",
+          "type": "number",
+          "value": 352
+        },
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "layer": "Puzzle",
+      "name": "GridSlot",
+      "persistentUuid": "c67d4596-cc29-47d9-a2ef-abc364401fb2",
+      "width": 196,
+      "x": 564,
+      "y": 42,
+      "zOrder": 21,
       "numberProperties": [],
       "stringProperties": [],
       "initialVariables": []
@@ -376,14 +792,286 @@
       "angle": 0,
       "customSize": true,
       "depth": 1,
-      "height": 203,
+      "height": 196,
+      "layer": "Puzzle",
+      "name": "GridSlot",
+      "persistentUuid": "e58cd873-a01a-44ba-8d63-8602ea15c667",
+      "width": 196,
+      "x": 693,
+      "y": 41,
+      "zOrder": 21,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 1
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "layer": "Puzzle",
+      "name": "GridSlot",
+      "persistentUuid": "5ffc8fb1-3cf7-4605-a765-a720c7d553e5",
+      "width": 196,
+      "x": 693,
+      "y": 171,
+      "zOrder": 21,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 4
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "layer": "Puzzle",
+      "name": "GridSlot",
+      "persistentUuid": "d31f503b-718e-4417-bfe9-d2d07dfbb4b5",
+      "width": 196,
+      "x": 818,
+      "y": 171,
+      "zOrder": 21,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 5
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "layer": "Puzzle",
+      "name": "GridSlot",
+      "persistentUuid": "450487f5-b167-4695-8fa1-7bd045e88713",
+      "width": 196,
+      "x": 565,
+      "y": 300,
+      "zOrder": 21,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 6
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 172,
       "keepRatio": true,
       "layer": "Puzzle",
-      "name": "PhotoScrap",
-      "persistentUuid": "8769bb79-0849-4552-8262-924c694441d5",
-      "width": 114,
-      "x": 705,
-      "y": 64,
+      "name": "GridSlot",
+      "persistentUuid": "860fba8d-8201-46bd-8a61-b91ef7b7d5f6",
+      "width": 196,
+      "x": 568,
+      "y": 430,
+      "zOrder": 21,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 9
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 9
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "layer": "Puzzle",
+      "name": "GridSlot",
+      "persistentUuid": "74387c3a-430b-4452-be6e-ae2c7e4ba03c",
+      "width": 196,
+      "x": 695,
+      "y": 300,
+      "zOrder": 21,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 7
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 7
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 172,
+      "keepRatio": true,
+      "layer": "Puzzle",
+      "name": "GridSlot",
+      "persistentUuid": "92dfa1c0-d6d6-4318-9bdc-4a0d6a87816a",
+      "width": 196,
+      "x": 696,
+      "y": 430,
+      "zOrder": 21,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 10
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 172,
+      "keepRatio": true,
+      "layer": "Puzzle",
+      "name": "GridSlot",
+      "persistentUuid": "15560300-648d-47aa-97fd-f1aa01df00fb",
+      "width": 196,
+      "x": 818,
+      "y": 429,
+      "zOrder": 21,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 11
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 11
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "layer": "Puzzle",
+      "name": "GridSlot",
+      "persistentUuid": "6c5a9e9b-5927-4fd6-9376-09895cbe2e59",
+      "width": 196,
+      "x": 818,
+      "y": 300,
+      "zOrder": 21,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 8
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "layer": "Puzzle",
+      "name": "GridSlot",
+      "persistentUuid": "0f11d040-954f-42be-a655-7e384b8b1342",
+      "width": 196,
+      "x": 564,
+      "y": 172,
+      "zOrder": 21,
+      "numberProperties": [
+        {
+          "name": "animation",
+          "value": 3
+        }
+      ],
+      "stringProperties": [],
+      "initialVariables": [
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "angle": 0,
+      "customSize": true,
+      "depth": 1,
+      "height": 196,
+      "layer": "Puzzle",
+      "name": "GridSlot",
+      "persistentUuid": "113375ae-7e9a-47eb-abe3-a3b112401c4d",
+      "width": 196,
+      "x": 818,
+      "y": 42,
       "zOrder": 21,
       "numberProperties": [
         {
@@ -394,341 +1082,9 @@
       "stringProperties": [],
       "initialVariables": [
         {
-          "name": "targetX",
+          "name": "PieceIndex",
           "type": "number",
           "value": 2
-        },
-        {
-          "name": "instanceNumber",
-          "type": "number",
-          "value": 2
-        }
-      ]
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 1,
-      "height": 203,
-      "keepRatio": true,
-      "layer": "Puzzle",
-      "name": "PhotoScrap",
-      "persistentUuid": "933aca7e-e941-4f12-b3ce-63fc4205bd36",
-      "width": 114,
-      "x": 819,
-      "y": 64,
-      "zOrder": 22,
-      "numberProperties": [
-        {
-          "name": "animation",
-          "value": 3
-        }
-      ],
-      "stringProperties": [],
-      "initialVariables": [
-        {
-          "name": "targetX",
-          "type": "number",
-          "value": 3
-        },
-        {
-          "name": "instanceNumber",
-          "type": "number",
-          "value": 3
-        }
-      ]
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 1,
-      "height": 203,
-      "keepRatio": true,
-      "layer": "Puzzle",
-      "name": "PhotoScrap",
-      "persistentUuid": "46d7c5a0-2d65-483f-bdb2-02df1019ff67",
-      "width": 114,
-      "x": 477,
-      "y": 267,
-      "zOrder": 23,
-      "numberProperties": [
-        {
-          "name": "animation",
-          "value": 4
-        }
-      ],
-      "stringProperties": [],
-      "initialVariables": [
-        {
-          "name": "targetY",
-          "type": "number",
-          "value": 1
-        },
-        {
-          "name": "instanceNumber",
-          "type": "number",
-          "value": 4
-        }
-      ]
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 1,
-      "height": 203,
-      "keepRatio": true,
-      "layer": "Puzzle",
-      "name": "PhotoScrap",
-      "persistentUuid": "c4e7dc68-4fc5-4107-8702-1d1fe98a1ecb",
-      "width": 114,
-      "x": 591,
-      "y": 267,
-      "zOrder": 24,
-      "numberProperties": [
-        {
-          "name": "animation",
-          "value": 5
-        }
-      ],
-      "stringProperties": [],
-      "initialVariables": [
-        {
-          "name": "targetX",
-          "type": "number",
-          "value": 1
-        },
-        {
-          "name": "targetY",
-          "type": "number",
-          "value": 1
-        },
-        {
-          "name": "instanceNumber",
-          "type": "number",
-          "value": 5
-        }
-      ]
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 1,
-      "height": 203,
-      "keepRatio": true,
-      "layer": "Puzzle",
-      "name": "PhotoScrap",
-      "persistentUuid": "717a7ab8-30a8-4575-bdf8-9355c69527ec",
-      "width": 114,
-      "x": 705,
-      "y": 267,
-      "zOrder": 25,
-      "numberProperties": [
-        {
-          "name": "animation",
-          "value": 6
-        }
-      ],
-      "stringProperties": [],
-      "initialVariables": [
-        {
-          "name": "targetX",
-          "type": "number",
-          "value": 2
-        },
-        {
-          "name": "targetY",
-          "type": "number",
-          "value": 1
-        },
-        {
-          "name": "instanceNumber",
-          "type": "number",
-          "value": 6
-        }
-      ]
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 1,
-      "height": 203,
-      "keepRatio": true,
-      "layer": "Puzzle",
-      "name": "PhotoScrap",
-      "persistentUuid": "cc437d54-3bfe-46d9-8776-fda7f7614eba",
-      "width": 114,
-      "x": 819,
-      "y": 267,
-      "zOrder": 26,
-      "numberProperties": [
-        {
-          "name": "animation",
-          "value": 7
-        }
-      ],
-      "stringProperties": [],
-      "initialVariables": [
-        {
-          "name": "targetX",
-          "type": "number",
-          "value": 3
-        },
-        {
-          "name": "targetY",
-          "type": "number",
-          "value": 1
-        },
-        {
-          "name": "instanceNumber",
-          "type": "number",
-          "value": 7
-        }
-      ]
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 1,
-      "height": 203,
-      "keepRatio": true,
-      "layer": "Puzzle",
-      "name": "PhotoScrap",
-      "persistentUuid": "cb103701-6090-49f3-a5b4-aaabda9bcafd",
-      "width": 114,
-      "x": 477,
-      "y": 469,
-      "zOrder": 23,
-      "numberProperties": [
-        {
-          "name": "animation",
-          "value": 8
-        }
-      ],
-      "stringProperties": [],
-      "initialVariables": [
-        {
-          "name": "targetY",
-          "type": "number",
-          "value": 2
-        },
-        {
-          "name": "instanceNumber",
-          "type": "number",
-          "value": 8
-        }
-      ]
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 1,
-      "height": 203,
-      "keepRatio": true,
-      "layer": "Puzzle",
-      "name": "PhotoScrap",
-      "persistentUuid": "d93bcbd3-da55-4340-a65d-c552c56ef6a4",
-      "width": 114,
-      "x": 591,
-      "y": 469,
-      "zOrder": 24,
-      "numberProperties": [
-        {
-          "name": "animation",
-          "value": 9
-        }
-      ],
-      "stringProperties": [],
-      "initialVariables": [
-        {
-          "name": "targetX",
-          "type": "number",
-          "value": 1
-        },
-        {
-          "name": "targetY",
-          "type": "number",
-          "value": 2
-        },
-        {
-          "name": "instanceNumber",
-          "type": "number",
-          "value": 9
-        }
-      ]
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 1,
-      "height": 203,
-      "keepRatio": true,
-      "layer": "Puzzle",
-      "name": "PhotoScrap",
-      "persistentUuid": "1ecac294-f582-4b93-b876-f6f817416aca",
-      "width": 114,
-      "x": 705,
-      "y": 469,
-      "zOrder": 25,
-      "numberProperties": [
-        {
-          "name": "animation",
-          "value": 10
-        }
-      ],
-      "stringProperties": [],
-      "initialVariables": [
-        {
-          "name": "targetX",
-          "type": "number",
-          "value": 2
-        },
-        {
-          "name": "targetY",
-          "type": "number",
-          "value": 2
-        },
-        {
-          "name": "instanceNumber",
-          "type": "number",
-          "value": 10
-        }
-      ]
-    },
-    {
-      "angle": 0,
-      "customSize": true,
-      "depth": 1,
-      "height": 203,
-      "keepRatio": true,
-      "layer": "Puzzle",
-      "name": "PhotoScrap",
-      "persistentUuid": "0afbb076-116a-4f0f-95ed-9eb06a8f4201",
-      "width": 114,
-      "x": 819,
-      "y": 469,
-      "zOrder": 26,
-      "numberProperties": [
-        {
-          "name": "animation",
-          "value": 11
-        }
-      ],
-      "stringProperties": [],
-      "initialVariables": [
-        {
-          "name": "targetX",
-          "type": "number",
-          "value": 3
-        },
-        {
-          "name": "targetY",
-          "type": "number",
-          "value": 2
-        },
-        {
-          "name": "instanceNumber",
-          "type": "number",
-          "value": 12
         }
       ]
     }
@@ -737,705 +1093,8 @@
     {
       "adaptCollisionMaskAutomatically": true,
       "assetStoreId": "",
-      "name": "PhotoScrap",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [
-        {
-          "name": "instanceNumber",
-          "type": "number",
-          "value": 0
-        },
-        {
-          "name": "targetX",
-          "type": "number",
-          "value": 0
-        },
-        {
-          "name": "targetY",
-          "type": "number",
-          "value": 0
-        }
-      ],
-      "effects": [
-        {
-          "effectType": "Outline",
-          "name": "outline",
-          "doubleParameters": {
-            "padding": 0,
-            "thickness": 2
-          },
-          "stringParameters": {
-            "color": "255;255;255"
-          },
-          "booleanParameters": {}
-        }
-      ],
-      "behaviors": [
-        {
-          "name": "Tween",
-          "type": "Tween::TweenBehavior"
-        }
-      ],
-      "animations": [
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-1-column-1.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-1-column-2.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-1-column-3.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-1-column-4.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-2-column-1.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-2-column-2.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-2-column-3.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-2-column-4.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-3-column-1.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-3-column-2.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-3-column-3.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-3-column-4.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
-      "name": "BlankSpace",
-      "type": "Sprite",
-      "updateIfNotVisible": false,
-      "variables": [
-        {
-          "name": "targetX",
-          "type": "number",
-          "value": 0
-        },
-        {
-          "name": "targetY",
-          "type": "number",
-          "value": 0
-        }
-      ],
-      "effects": [],
-      "behaviors": [
-        {
-          "name": "Tween",
-          "type": "Tween::TweenBehavior"
-        }
-      ],
-      "animations": [
-        {
-          "name": "",
-          "useMultipleDirections": false,
-          "directions": [
-            {
-              "looping": false,
-              "timeBetweenFrames": 0.08,
-              "sprites": [
-                {
-                  "hasCustomCollisionMask": true,
-                  "image": "assets/objects/photo_scraps/row-1-column-1.jpg",
-                  "points": [],
-                  "originPoint": {
-                    "name": "origine",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "centerPoint": {
-                    "automatic": true,
-                    "name": "centre",
-                    "x": 0,
-                    "y": 0
-                  },
-                  "customCollisionMask": [
-                    [
-                      {
-                        "x": 0,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 0
-                      },
-                      {
-                        "x": 180,
-                        "y": 240
-                      },
-                      {
-                        "x": 0,
-                        "y": 240
-                      }
-                    ]
-                  ]
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "adaptCollisionMaskAutomatically": true,
-      "assetStoreId": "",
       "name": "Background",
+      "persistentUuid": "d9b8deec-6bc6-44b8-9902-f946d0262dee",
       "type": "Sprite",
       "updateIfNotVisible": false,
       "variables": [],
@@ -1510,9 +1169,10 @@
       "height": 540,
       "leftMargin": 32,
       "name": "PopupBackground",
+      "persistentUuid": "e2e36ad7-45bf-4253-a6a5-4080f10aff08",
       "rightMargin": 32,
       "texture": "assets\\ui\\ui_background_border_gold.png",
-      "tiled": false,
+      "tiled": true,
       "topMargin": 32,
       "type": "PanelSpriteObject::PanelSprite",
       "width": 960,
@@ -1525,6 +1185,7 @@
       "bold": false,
       "italic": false,
       "name": "ExitPopupText",
+      "persistentUuid": "8b5423f4-265e-4d52-b9e1-0a047fd468f4",
       "smoothed": true,
       "type": "TextObject::Text",
       "underlined": false,
@@ -1566,6 +1227,7 @@
     {
       "assetStoreId": "",
       "name": "LeaveButton",
+      "persistentUuid": "2447d340-8402-4e54-a3d3-cd50e513abcd",
       "type": "PanelSpriteButton::PanelSpriteButton",
       "variant": "UMDButton",
       "variables": [],
@@ -1580,6 +1242,7 @@
       "bold": false,
       "italic": false,
       "name": "WinPopupText",
+      "persistentUuid": "10128e01-ad8a-4630-9836-cb9c2294a311",
       "smoothed": true,
       "type": "TextObject::Text",
       "underlined": false,
@@ -1623,13 +1286,14 @@
       "bold": false,
       "italic": false,
       "name": "TutorialText",
+      "persistentUuid": "8ac98ceb-d3b0-4083-919c-899da1d94413",
       "smoothed": true,
       "type": "TextObject::Text",
       "underlined": false,
       "variables": [],
       "effects": [],
       "behaviors": [],
-      "string": "Click or tap on the squares outlined in green to slide them into the blank space. Restore the photograph to win.",
+      "string": "Drag the Puzzle Pieces to the correct locations to remake the photo",
       "font": "assets\\fonts\\BilkoOpti-Regular.otf",
       "textAlignment": "center",
       "characterSize": 43,
@@ -1652,7 +1316,7 @@
         "shadowOpacity": 127,
         "smoothed": true,
         "underlined": false,
-        "text": "Click or tap on the squares outlined in green to slide them into the blank space. Restore the photograph to win.",
+        "text": "Drag the Puzzle Pieces to the correct locations to remake the photo",
         "font": "assets\\fonts\\BilkoOpti-Regular.otf",
         "textAlignment": "center",
         "verticalTextAlignment": "center",
@@ -1666,6 +1330,7 @@
       "bold": true,
       "italic": true,
       "name": "TutorialHeader",
+      "persistentUuid": "3c5fc762-f4c3-4e85-b2d0-ad49ff2cd3c8",
       "smoothed": true,
       "type": "TextObject::Text",
       "underlined": false,
@@ -1707,6 +1372,7 @@
     {
       "assetStoreId": "",
       "name": "StartButton",
+      "persistentUuid": "1cd2bee5-959c-41e1-9c03-421b2bbb47f2",
       "type": "PanelSpriteButton::PanelSpriteButton",
       "variant": "UMDButton",
       "variables": [],
@@ -1715,17 +1381,1222 @@
       "content": {
         "LabelText": "Start"
       }
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "PhotoScrap",
+      "persistentUuid": "ca1423d4-248e-4003-a377-5ee7bbee3083",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "CorrectX",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "CorrectY",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "IsPlaced",
+          "type": "boolean",
+          "value": false
+        }
+      ],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "Draggable",
+          "type": "DraggableBehavior::Draggable",
+          "checkCollisionMask": true
+        }
+      ],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_1.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_4.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_6.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_7.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_8.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_9.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_10.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_11.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_12.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "adaptCollisionMaskAutomatically": true,
+      "assetStoreId": "",
+      "name": "GridSlot",
+      "persistentUuid": "cfa9aa4c-0830-4de0-99d4-0de4b9952f7c",
+      "type": "Sprite",
+      "updateIfNotVisible": false,
+      "variables": [
+        {
+          "name": "PieceIndex",
+          "type": "number",
+          "value": 0
+        }
+      ],
+      "effects": [],
+      "behaviors": [],
+      "animations": [
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_1.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_2.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_3.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_4.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_5.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_6.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_7.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_8.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_9.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_10.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_11.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "",
+          "useMultipleDirections": false,
+          "directions": [
+            {
+              "looping": false,
+              "timeBetweenFrames": 0.08,
+              "sprites": [
+                {
+                  "hasCustomCollisionMask": true,
+                  "image": "assets/objects/puzzle_pieces/png/puzzle_piece_12.png",
+                  "points": [],
+                  "originPoint": {
+                    "name": "origine",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "centerPoint": {
+                    "automatic": true,
+                    "name": "centre",
+                    "x": 0,
+                    "y": 0
+                  },
+                  "customCollisionMask": [
+                    [
+                      {
+                        "x": 167,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 167
+                      },
+                      {
+                        "x": 836,
+                        "y": 936
+                      },
+                      {
+                        "x": 167,
+                        "y": 936
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "objectsFolderStructure": {
     "folderName": "__ROOT",
     "children": [
-      {
-        "objectName": "PhotoScrap"
-      },
-      {
-        "objectName": "BlankSpace"
-      },
       {
         "objectName": "Background"
       },
@@ -1752,6 +2623,12 @@
       },
       {
         "objectName": "TutorialHeader"
+      },
+      {
+        "objectName": "PhotoScrap"
+      },
+      {
+        "objectName": "GridSlot"
       }
     ]
   },
@@ -1778,17 +2655,6 @@
             }
           ],
           "actions": [
-            {
-              "type": {
-                "value": "OpacityCapability::OpacityBehavior::SetValue"
-              },
-              "parameters": [
-                "BlankSpace",
-                "Opacity",
-                "=",
-                "0"
-              ]
-            },
             {
               "type": {
                 "value": "HideLayer"
@@ -1853,280 +2719,85 @@
                 "yes",
                 ""
               ]
-            }
-          ],
-          "events": [
-            {
-              "colorB": 228,
-              "colorG": 176,
-              "colorR": 74,
-              "creationTime": 0,
-              "name": "Set up painting",
-              "source": "",
-              "type": "BuiltinCommonInstructions::Group",
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "topLeftPosition.x",
-                        "=",
-                        "(CameraWidth() - (PhotoScrap.Width() * 4)) / 2"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "topLeftPosition.y",
-                        "=",
-                        "(CameraHeight() - (PhotoScrap.Height() * 3)) / 2"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::ForEach",
-                  "object": "Slideable",
-                  "conditions": [],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "MettreXY"
-                      },
-                      "parameters": [
-                        "Slideable",
-                        "=",
-                        "topLeftPosition.x + (Slideable.targetX * Slideable.Width())",
-                        "=",
-                        "topLeftPosition.y + (Slideable.targetY * Slideable.Height())"
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "parameters": []
             },
             {
-              "colorB": 228,
-              "colorG": 176,
-              "colorR": 74,
-              "creationTime": 0,
-              "folded": true,
-              "name": "Shuffle",
-              "source": "",
-              "type": "BuiltinCommonInstructions::Group",
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Repeat",
-                  "repeatExpression": "200",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::Or"
-                      },
-                      "parameters": [],
-                      "subInstructions": [
-                        {
-                          "type": {
-                            "value": "BuiltinCommonInstructions::And"
-                          },
-                          "parameters": [],
-                          "subInstructions": [
-                            {
-                              "type": {
-                                "value": "PosY"
-                              },
-                              "parameters": [
-                                "PhotoScrap",
-                                "=",
-                                "BlankSpace.Y()"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::Or"
-                              },
-                              "parameters": [],
-                              "subInstructions": [
-                                {
-                                  "type": {
-                                    "value": "PosX"
-                                  },
-                                  "parameters": [
-                                    "PhotoScrap",
-                                    "=",
-                                    "BlankSpace.X() - PhotoScrap.Width()"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "PosX"
-                                  },
-                                  "parameters": [
-                                    "PhotoScrap",
-                                    "=",
-                                    "BlankSpace.X() + BlankSpace.Width()"
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "BuiltinCommonInstructions::And"
-                          },
-                          "parameters": [],
-                          "subInstructions": [
-                            {
-                              "type": {
-                                "value": "PosX"
-                              },
-                              "parameters": [
-                                "PhotoScrap",
-                                "=",
-                                "BlankSpace.X()"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::Or"
-                              },
-                              "parameters": [],
-                              "subInstructions": [
-                                {
-                                  "type": {
-                                    "value": "PosY"
-                                  },
-                                  "parameters": [
-                                    "PhotoScrap",
-                                    "=",
-                                    "BlankSpace.Y() - PhotoScrap.Height()"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "PosY"
-                                  },
-                                  "parameters": [
-                                    "PhotoScrap",
-                                    "=",
-                                    "BlankSpace.Y() + BlankSpace.Height()"
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ],
-                  "actions": [],
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "AjoutHasard"
-                          },
-                          "parameters": [
-                            "",
-                            "PhotoScrap"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "NumberObjectVariable"
-                          },
-                          "parameters": [
-                            "PhotoScrap",
-                            "instanceNumber",
-                            "!=",
-                            "lastSlide"
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "initialX",
-                            "=",
-                            "PhotoScrap.X()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "initialY",
-                            "=",
-                            "PhotoScrap.Y()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "MettreXY"
-                          },
-                          "parameters": [
-                            "PhotoScrap",
-                            "=",
-                            "BlankSpace.X()",
-                            "=",
-                            "BlankSpace.Y()"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "MettreXY"
-                          },
-                          "parameters": [
-                            "BlankSpace",
-                            "=",
-                            "initialX",
-                            "=",
-                            "initialY"
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "SetNumberVariable"
-                          },
-                          "parameters": [
-                            "lastSlide",
-                            "=",
-                            "PhotoScrap.instanceNumber"
-                          ]
-                        }
-                      ],
-                      "variables": [
-                        {
-                          "name": "initialX",
-                          "type": "number",
-                          "value": 0
-                        },
-                        {
-                          "name": "initialY",
-                          "type": "number",
-                          "value": 0
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "parameters": []
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "PhotoScrap",
+                "=",
+                "RandomInRange(50,900)",
+                "=",
+                "RandomInRange(500,600)"
+              ]
+            },
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "GridSlot",
+                "Opacity",
+                "=",
+                "100"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "PlacedCount",
+                "=",
+                "0"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::ForEach",
+          "object": "PhotoScrap",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberObjectVariable"
+              },
+              "parameters": [
+                "GridSlot",
+                "PieceIndex",
+                "=",
+                "PhotoScrap.Animation()"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberObjectVariable"
+              },
+              "parameters": [
+                "PhotoScrap",
+                "CorrectX",
+                "=",
+                "GridSlot.X()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberObjectVariable"
+              },
+              "parameters": [
+                "PhotoScrap",
+                "CorrectY",
+                "=",
+                "GridSlot.Y()"
+              ]
             }
           ]
         }
@@ -2138,7 +2809,6 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "folded": true,
       "name": "Tutorial",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -2491,13 +3161,11 @@
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "folded": true,
-      "name": "Main Loop",
+      "name": "Grid",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
       "events": [
         {
-          "folded": true,
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [],
           "actions": [
@@ -2509,28 +3177,6 @@
                 "",
                 "\"default\"",
                 ""
-              ]
-            },
-            {
-              "type": {
-                "value": "EffectCapability::EffectBehavior::SetEffectStringParameter"
-              },
-              "parameters": [
-                "PhotoScrap",
-                "Effect",
-                "\"outline\"",
-                "\"color\"",
-                "\"255;255;255\""
-              ]
-            },
-            {
-              "type": {
-                "value": "ChangePlan"
-              },
-              "parameters": [
-                "PhotoScrap",
-                "=",
-                "0"
               ]
             }
           ],
@@ -2573,367 +3219,8 @@
               "events": [
                 {
                   "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "inverted": true,
-                        "value": "Tween::IsPlaying"
-                      },
-                      "parameters": [
-                        "BlankSpace",
-                        "Tween",
-                        "\"slide\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::Or"
-                      },
-                      "parameters": [],
-                      "subInstructions": [
-                        {
-                          "type": {
-                            "value": "BuiltinCommonInstructions::And"
-                          },
-                          "parameters": [],
-                          "subInstructions": [
-                            {
-                              "type": {
-                                "value": "PosY"
-                              },
-                              "parameters": [
-                                "PhotoScrap",
-                                "=",
-                                "BlankSpace.Y()"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::Or"
-                              },
-                              "parameters": [],
-                              "subInstructions": [
-                                {
-                                  "type": {
-                                    "value": "PosX"
-                                  },
-                                  "parameters": [
-                                    "PhotoScrap",
-                                    "=",
-                                    "BlankSpace.X() - PhotoScrap.Width()"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "PosX"
-                                  },
-                                  "parameters": [
-                                    "PhotoScrap",
-                                    "=",
-                                    "BlankSpace.X() + BlankSpace.Width()"
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "BuiltinCommonInstructions::And"
-                          },
-                          "parameters": [],
-                          "subInstructions": [
-                            {
-                              "type": {
-                                "value": "PosX"
-                              },
-                              "parameters": [
-                                "PhotoScrap",
-                                "=",
-                                "BlankSpace.X()"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "BuiltinCommonInstructions::Or"
-                              },
-                              "parameters": [],
-                              "subInstructions": [
-                                {
-                                  "type": {
-                                    "value": "PosY"
-                                  },
-                                  "parameters": [
-                                    "PhotoScrap",
-                                    "=",
-                                    "BlankSpace.Y() - PhotoScrap.Height()"
-                                  ]
-                                },
-                                {
-                                  "type": {
-                                    "value": "PosY"
-                                  },
-                                  "parameters": [
-                                    "PhotoScrap",
-                                    "=",
-                                    "BlankSpace.Y() + BlankSpace.Height()"
-                                  ]
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "EffectCapability::EffectBehavior::SetEffectStringParameter"
-                      },
-                      "parameters": [
-                        "PhotoScrap",
-                        "Effect",
-                        "\"outline\"",
-                        "\"color\"",
-                        "\"0;255;0\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "ChangePlan"
-                      },
-                      "parameters": [
-                        "PhotoScrap",
-                        "=",
-                        "1"
-                      ]
-                    }
-                  ],
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "SourisSurObjet"
-                          },
-                          "parameters": [
-                            "PhotoScrap",
-                            "",
-                            "",
-                            ""
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "CursorType::ChangeCursorType"
-                          },
-                          "parameters": [
-                            "",
-                            "\"pointer\"",
-                            ""
-                          ]
-                        }
-                      ],
-                      "events": [
-                        {
-                          "type": "BuiltinCommonInstructions::Standard",
-                          "conditions": [
-                            {
-                              "type": {
-                                "value": "MouseButtonFromTextReleased"
-                              },
-                              "parameters": [
-                                "",
-                                "\"Left\""
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "PickNearest"
-                              },
-                              "parameters": [
-                                "BlankSpace",
-                                "PhotoScrap.X()",
-                                "PhotoScrap.Y()",
-                                ""
-                              ]
-                            }
-                          ],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "Tween::TweenBehavior::AddObjectPositionTween2"
-                              },
-                              "parameters": [
-                                "PhotoScrap",
-                                "Tween",
-                                "\"slide\"",
-                                "BlankSpace.X()",
-                                "BlankSpace.Y()",
-                                "\"easeFromTo\"",
-                                ".25",
-                                "no"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "Tween::TweenBehavior::AddObjectPositionTween2"
-                              },
-                              "parameters": [
-                                "BlankSpace",
-                                "Tween",
-                                "\"slide\"",
-                                "PhotoScrap.X()",
-                                "PhotoScrap.Y()",
-                                "\"easeFromTo\"",
-                                ".25",
-                                "no"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "PlaySound"
-                              },
-                              "parameters": [
-                                "",
-                                "assets\\sfx\\swipe.wav",
-                                "",
-                                "25",
-                                ".5"
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
                   "conditions": [],
                   "actions": [],
-                  "events": [
-                    {
-                      "type": "BuiltinCommonInstructions::ForEach",
-                      "object": "Slideable",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "BuiltinCommonInstructions::Or"
-                          },
-                          "parameters": [],
-                          "subInstructions": [
-                            {
-                              "type": {
-                                "value": "PosX"
-                              },
-                              "parameters": [
-                                "Slideable",
-                                "!=",
-                                "topLeftPosition.x + (Slideable.targetX * Slideable.Width())"
-                              ]
-                            },
-                            {
-                              "type": {
-                                "value": "PosY"
-                              },
-                              "parameters": [
-                                "Slideable",
-                                "!=",
-                                "topLeftPosition.y + (Slideable.targetY * Slideable.Height())"
-                              ]
-                            }
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetBooleanVariable"
-                          },
-                          "parameters": [
-                            "isGameOver",
-                            "False",
-                            ""
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "BuiltinCommonInstructions::Standard",
-                      "conditions": [
-                        {
-                          "type": {
-                            "value": "BooleanVariable"
-                          },
-                          "parameters": [
-                            "isGameOver",
-                            "True",
-                            ""
-                          ]
-                        }
-                      ],
-                      "actions": [
-                        {
-                          "type": {
-                            "value": "SetBooleanVariable"
-                          },
-                          "parameters": [
-                            "GameOver",
-                            "True",
-                            ""
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "Tween::TweenBehavior::AddObjectOpacityTween2"
-                          },
-                          "parameters": [
-                            "BlankSpace",
-                            "Tween",
-                            "\"opacity\"",
-                            "255",
-                            "\"easeTo\"",
-                            "3",
-                            ""
-                          ]
-                        },
-                        {
-                          "type": {
-                            "value": "ResetTimer"
-                          },
-                          "parameters": [
-                            "",
-                            "\"gameOver\""
-                          ]
-                        }
-                      ],
-                      "events": [
-                        {
-                          "type": "BuiltinCommonInstructions::ForEach",
-                          "object": "PhotoScrap",
-                          "conditions": [],
-                          "actions": [
-                            {
-                              "type": {
-                                "value": "EffectCapability::EffectBehavior::EnableEffect"
-                              },
-                              "parameters": [
-                                "PhotoScrap",
-                                "Effect",
-                                "\"outline\"",
-                                "no"
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ],
                   "variables": [
                     {
                       "name": "isGameOver",
@@ -2950,71 +3237,166 @@
       "parameters": []
     },
     {
-      "colorB": 228,
-      "colorG": 176,
-      "colorR": 74,
-      "creationTime": 0,
-      "disabled": true,
-      "folded": true,
-      "name": "DEBUG",
-      "source": "",
-      "type": "BuiltinCommonInstructions::Group",
+      "type": "BuiltinCommonInstructions::Standard",
+      "conditions": [
+        {
+          "type": {
+            "value": "MouseButtonFromTextReleased"
+          },
+          "parameters": [
+            "",
+            "\"Left\""
+          ]
+        },
+        {
+          "type": {
+            "value": "BooleanObjectVariable"
+          },
+          "parameters": [
+            "PhotoScrap",
+            "IsPlaced",
+            "False",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "Distance"
+          },
+          "parameters": [
+            "PhotoScrap",
+            "GridSlot",
+            "50",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "NumberObjectVariable"
+          },
+          "parameters": [
+            "GridSlot",
+            "PieceIndex",
+            "=",
+            "PhotoScrap.Animation()"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "type": {
+            "value": "SetX"
+          },
+          "parameters": [
+            "PhotoScrap",
+            "=",
+            "PhotoScrap.Variable(CorrectX)"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetY"
+          },
+          "parameters": [
+            "PhotoScrap",
+            "=",
+            "PhotoScrap.Variable(CorrectY)"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetBooleanObjectVariable"
+          },
+          "parameters": [
+            "PhotoScrap",
+            "IsPlaced",
+            "True",
+            ""
+          ]
+        },
+        {
+          "type": {
+            "value": "ActivateBehavior"
+          },
+          "parameters": [
+            "PhotoScrap",
+            "Draggable",
+            "no"
+          ]
+        },
+        {
+          "type": {
+            "value": "SetNumberVariable"
+          },
+          "parameters": [
+            "PlacedCount",
+            "+",
+            "1"
+          ]
+        },
+        {
+          "type": {
+            "value": "PlaySound"
+          },
+          "parameters": [
+            "",
+            "assets\\sfx\\pickup.wav",
+            "",
+            "50",
+            ""
+          ]
+        }
+      ],
       "events": [
         {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
               "type": {
-                "value": "BooleanVariable"
+                "value": "NumberVariable"
               },
               "parameters": [
-                "DEBUG",
+                "PlacedCount",
+                "=",
+                "12"
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "GameOver",
                 "True",
                 ""
               ]
             },
             {
               "type": {
-                "value": "KeyFromTextReleased"
+                "value": "ResetTimer"
               },
               "parameters": [
                 "",
-                "\"a\""
-              ]
-            }
-          ],
-          "actions": [],
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::ForEach",
-              "object": "Slideable",
-              "conditions": [],
-              "actions": [
-                {
-                  "type": {
-                    "value": "MettreXY"
-                  },
-                  "parameters": [
-                    "Slideable",
-                    "=",
-                    "topLeftPosition.x + (Slideable.targetX * Slideable.Width())",
-                    "=",
-                    "topLeftPosition.y + (Slideable.targetY * Slideable.Height())"
-                  ]
-                }
+                "\"gameOver\""
               ]
             }
           ]
         }
-      ],
-      "parameters": []
+      ]
     },
     {
       "colorB": 228,
       "colorG": 176,
       "colorR": 74,
       "creationTime": 0,
-      "folded": true,
       "name": "Game Over",
       "source": "",
       "type": "BuiltinCommonInstructions::Group",
@@ -3040,7 +3422,7 @@
                 "",
                 "\"gameOver\"",
                 ">=",
-                "3.5"
+                "1.5"
               ]
             },
             {
@@ -3365,10 +3747,6 @@
     {
       "name": "Text",
       "type": "TextContainerCapability::TextContainerBehavior"
-    },
-    {
-      "name": "Tween",
-      "type": "Tween::TweenBehavior"
     }
   ]
 }

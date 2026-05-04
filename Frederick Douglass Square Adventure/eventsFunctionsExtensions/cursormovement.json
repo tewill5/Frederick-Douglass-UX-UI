@@ -1,6 +1,7 @@
 {
   "author": "D8H",
   "category": "Input",
+  "dimension": "",
   "extensionNamespace": "",
   "fullName": "Cursor movement conditions",
   "gdevelopVersion": ">=5.5.222",
@@ -211,6 +212,20 @@
       "objectGroups": []
     }
   ],
+  "eventsFunctionsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "functionName": "CursorStayStill"
+      },
+      {
+        "functionName": "CursorIsMoving"
+      },
+      {
+        "functionName": "onScenePostEvents"
+      }
+    ]
+  },
   "eventsBasedBehaviors": [],
   "eventsBasedObjects": []
 }
