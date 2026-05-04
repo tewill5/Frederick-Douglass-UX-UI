@@ -1,6 +1,7 @@
 {
   "author": "Arthur Pacaud (arthuro555)",
   "category": "General",
+  "dimension": "",
   "extensionNamespace": "",
   "fullName": "Array tools",
   "gdevelopVersion": ">=5.5.222",
@@ -4452,6 +4453,380 @@
       "objectGroups": []
     }
   ],
+  "eventsFunctionsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "folderName": "Scene variables/Array search",
+        "children": [
+          {
+            "functionName": "IndexOf"
+          },
+          {
+            "functionName": "IndexOfStr"
+          },
+          {
+            "functionName": "LastIndexOf"
+          },
+          {
+            "functionName": "LastIndexOfStr"
+          },
+          {
+            "functionName": "HasNumber"
+          },
+          {
+            "functionName": "HasString"
+          }
+        ]
+      },
+      {
+        "folderName": "Scene variables/Array access",
+        "children": [
+          {
+            "functionName": "RandomNumberInArray"
+          },
+          {
+            "functionName": "RandomStringInArray"
+          },
+          {
+            "functionName": "PopNumber"
+          },
+          {
+            "functionName": "PopString"
+          },
+          {
+            "functionName": "ShiftNumber"
+          },
+          {
+            "functionName": "ShiftString"
+          },
+          {
+            "functionName": "Pop"
+          },
+          {
+            "functionName": "Shift"
+          }
+        ]
+      },
+      {
+        "folderName": "Scene variables/Array creation",
+        "children": [
+          {
+            "functionName": "Slice"
+          },
+          {
+            "functionName": "Concatenate"
+          },
+          {
+            "functionName": "FillNumber"
+          },
+          {
+            "functionName": "SplitString"
+          }
+        ]
+      },
+      {
+        "folderName": "Scene variables/Array manipulation",
+        "children": [
+          {
+            "functionName": "Splice"
+          },
+          {
+            "functionName": "AppendAll"
+          },
+          {
+            "functionName": "Reverse"
+          },
+          {
+            "functionName": "Shuffle"
+          },
+          {
+            "functionName": "Flatten"
+          },
+          {
+            "functionName": "InsertAt"
+          }
+        ]
+      },
+      {
+        "folderName": "Scene variables/String arrays",
+        "children": [
+          {
+            "functionName": "Join"
+          }
+        ]
+      },
+      {
+        "folderName": "Scene variables/Number arrays",
+        "children": [
+          {
+            "functionName": "Sum"
+          },
+          {
+            "functionName": "Min"
+          },
+          {
+            "functionName": "Max"
+          },
+          {
+            "functionName": "Mean"
+          },
+          {
+            "functionName": "Median"
+          },
+          {
+            "functionName": "Sort"
+          }
+        ]
+      },
+      {
+        "folderName": "Global variables/Array search",
+        "children": [
+          {
+            "functionName": "GlobalIndexOf"
+          },
+          {
+            "functionName": "GlobalIndexOfStr"
+          },
+          {
+            "functionName": "GlobalLastIndexOf"
+          },
+          {
+            "functionName": "GlobalLastIndexOfStr"
+          },
+          {
+            "functionName": "GlobalHasNumber"
+          },
+          {
+            "functionName": "GlobalHasString"
+          }
+        ]
+      },
+      {
+        "folderName": "Global variables/Array access",
+        "children": [
+          {
+            "functionName": "GlobalRandomNumberInArray"
+          },
+          {
+            "functionName": "GlobalRandomStringInArray"
+          },
+          {
+            "functionName": "GlobalPopNumber"
+          },
+          {
+            "functionName": "GlobalPopString"
+          },
+          {
+            "functionName": "GlobalShiftNumber"
+          },
+          {
+            "functionName": "GlobalShiftString"
+          },
+          {
+            "functionName": "GlobalPop"
+          },
+          {
+            "functionName": "GlobalShift"
+          }
+        ]
+      },
+      {
+        "folderName": "Global variables/Array creation",
+        "children": [
+          {
+            "functionName": "GlobalSlice"
+          },
+          {
+            "functionName": "GlobalConcatenate"
+          },
+          {
+            "functionName": "GlobalFillNumber"
+          },
+          {
+            "functionName": "GlobalSplitString"
+          }
+        ]
+      },
+      {
+        "folderName": "Global variables/Array manipulation",
+        "children": [
+          {
+            "functionName": "GlobalSplice"
+          },
+          {
+            "functionName": "GlobalAppendAll"
+          },
+          {
+            "functionName": "GlobalReverse"
+          },
+          {
+            "functionName": "GlobalShuffle"
+          },
+          {
+            "functionName": "GlobalFlatten"
+          },
+          {
+            "functionName": "GlobalInsertAt"
+          }
+        ]
+      },
+      {
+        "folderName": "Global variables/String arrays",
+        "children": [
+          {
+            "functionName": "GlobalJoin"
+          }
+        ]
+      },
+      {
+        "folderName": "Global variables/Number arrays",
+        "children": [
+          {
+            "functionName": "GlobalSum"
+          },
+          {
+            "functionName": "GlobalMin"
+          },
+          {
+            "functionName": "GlobalMax"
+          },
+          {
+            "functionName": "GlobalMean"
+          },
+          {
+            "functionName": "GlobalMedian"
+          },
+          {
+            "functionName": "GlobalSort"
+          }
+        ]
+      },
+      {
+        "folderName": "Object variables/Array search",
+        "children": [
+          {
+            "functionName": "ObjectIndexOf"
+          },
+          {
+            "functionName": "ObjectIndexOfStr"
+          },
+          {
+            "functionName": "ObjectLastIndexOf"
+          },
+          {
+            "functionName": "ObjectLastIndexOfStr"
+          },
+          {
+            "functionName": "ObjectHasNumber"
+          },
+          {
+            "functionName": "ObjectHasString"
+          }
+        ]
+      },
+      {
+        "folderName": "Object variables/Array access",
+        "children": [
+          {
+            "functionName": "ObjectRandomNumberInArray"
+          },
+          {
+            "functionName": "ObjectRandomStringInArray"
+          },
+          {
+            "functionName": "ObjectPopNumber"
+          },
+          {
+            "functionName": "ObjectPopString"
+          },
+          {
+            "functionName": "ObjectShiftNumber"
+          },
+          {
+            "functionName": "ObjectShiftString"
+          },
+          {
+            "functionName": "ObjectPop"
+          },
+          {
+            "functionName": "ObjectShift"
+          }
+        ]
+      },
+      {
+        "folderName": "Object variables/Array creation",
+        "children": [
+          {
+            "functionName": "ObjectSlice"
+          },
+          {
+            "functionName": "ObjectConcatenate"
+          },
+          {
+            "functionName": "ObjectFillNumber"
+          },
+          {
+            "functionName": "ObjectSplitString"
+          }
+        ]
+      },
+      {
+        "folderName": "Object variables/Array manipulation",
+        "children": [
+          {
+            "functionName": "ObjectSplice"
+          },
+          {
+            "functionName": "ObjectAppendAll"
+          },
+          {
+            "functionName": "ObjectReverse"
+          },
+          {
+            "functionName": "ObjectShuffle"
+          },
+          {
+            "functionName": "ObjectFlatten"
+          },
+          {
+            "functionName": "ObjectInsertAt"
+          }
+        ]
+      },
+      {
+        "folderName": "Object variables/String arrays",
+        "children": [
+          {
+            "functionName": "ObjectJoin"
+          }
+        ]
+      },
+      {
+        "folderName": "Object variables/Number arrays",
+        "children": [
+          {
+            "functionName": "ObjectSum"
+          },
+          {
+            "functionName": "ObjectMin"
+          },
+          {
+            "functionName": "ObjectMax"
+          },
+          {
+            "functionName": "ObjectMean"
+          },
+          {
+            "functionName": "ObjectMedian"
+          },
+          {
+            "functionName": "ObjectSort"
+          }
+        ]
+      }
+    ]
+  },
   "eventsBasedBehaviors": [],
   "eventsBasedObjects": []
 }

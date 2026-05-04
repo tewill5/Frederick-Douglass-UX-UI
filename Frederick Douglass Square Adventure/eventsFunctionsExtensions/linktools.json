@@ -1,6 +1,7 @@
 {
   "author": "D8H",
   "category": "Game mechanic",
+  "dimension": "",
   "extensionNamespace": "",
   "fullName": "Linked Objects Tools",
   "gdevelopVersion": ">=5.5.222",
@@ -1254,12 +1255,46 @@
       "objectGroups": []
     }
   ],
+  "eventsFunctionsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "folderName": "Objects",
+        "children": [
+          {
+            "functionName": "LinkRectangularNeighbors"
+          },
+          {
+            "functionName": "LinkHexagonalNeighbors"
+          },
+          {
+            "functionName": "LinkIsometricRectangularNeighbors"
+          },
+          {
+            "functionName": "CanReachWithMaxWeight"
+          },
+          {
+            "functionName": "CanReachWithMaxLength"
+          },
+          {
+            "functionName": "CanReach"
+          }
+        ]
+      },
+      {
+        "functionName": "CostSum"
+      }
+    ]
+  },
   "eventsBasedBehaviors": [
     {
       "description": "The object will move from one object instance to another according to how they are linked to one another to reach a targeted object.",
       "fullName": "Link path finding",
+      "helpPath": "",
+      "iconUrl": "",
       "name": "LinkPathFinding",
       "objectType": "",
+      "previewIconUrl": "",
       "eventsFunctions": [
         {
           "fullName": "",
@@ -2549,6 +2584,7 @@
           "fullName": "",
           "functionType": "ActionWithOperator",
           "getterName": "Acceleration",
+          "group": "Link path finding configuration",
           "name": "SetAcceleration",
           "sentence": "",
           "events": [
@@ -2629,6 +2665,7 @@
           "fullName": "",
           "functionType": "ActionWithOperator",
           "getterName": "SpeedMax",
+          "group": "Link path finding configuration",
           "name": "SetSpeedMax",
           "sentence": "",
           "events": [
@@ -2709,6 +2746,7 @@
           "fullName": "",
           "functionType": "ActionWithOperator",
           "getterName": "RotationSpeed",
+          "group": "Link path finding configuration",
           "name": "SetRotationSpeed",
           "sentence": "",
           "events": [
@@ -2789,6 +2827,7 @@
           "fullName": "",
           "functionType": "ActionWithOperator",
           "getterName": "AngleOffset",
+          "group": "Link path finding configuration",
           "name": "SetAngleOffset",
           "sentence": "",
           "events": [
@@ -2959,6 +2998,97 @@
           "objectGroups": []
         }
       ],
+      "eventsFunctionsFolderStructure": {
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "functionName": "doStepPreEvents"
+          },
+          {
+            "functionName": "MoveTo"
+          },
+          {
+            "functionName": "HasReachedNode"
+          },
+          {
+            "functionName": "ForgetPath"
+          },
+          {
+            "functionName": "SetNextNode"
+          },
+          {
+            "functionName": "IsMoving"
+          },
+          {
+            "functionName": "PathFound"
+          },
+          {
+            "functionName": "HasReachedDestination"
+          },
+          {
+            "functionName": "Speed"
+          },
+          {
+            "functionName": "NodeCount"
+          },
+          {
+            "functionName": "NodeX"
+          },
+          {
+            "functionName": "NodeY"
+          },
+          {
+            "functionName": "NextNodeIndex"
+          },
+          {
+            "functionName": "NextNodeX"
+          },
+          {
+            "functionName": "NextNodeY"
+          },
+          {
+            "functionName": "DestinationX"
+          },
+          {
+            "functionName": "DestinationY"
+          },
+          {
+            "folderName": "Link path finding configuration",
+            "children": [
+              {
+                "functionName": "Acceleration"
+              },
+              {
+                "functionName": "SetAcceleration"
+              },
+              {
+                "functionName": "SpeedMax"
+              },
+              {
+                "functionName": "SetSpeedMax"
+              },
+              {
+                "functionName": "RotationSpeed"
+              },
+              {
+                "functionName": "SetRotationSpeed"
+              },
+              {
+                "functionName": "AngleOffset"
+              },
+              {
+                "functionName": "SetAngleOffset"
+              },
+              {
+                "functionName": "Rotate"
+              },
+              {
+                "functionName": "SetRotate"
+              }
+            ]
+          }
+        ]
+      },
       "propertyDescriptors": [
         {
           "value": "400",
@@ -3044,7 +3174,47 @@
           "name": "NextNodeAngle"
         }
       ],
-      "sharedPropertyDescriptors": []
+      "propertiesFolderStructure": {
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "propertyName": "Acceleration"
+          },
+          {
+            "propertyName": "SpeedMax"
+          },
+          {
+            "propertyName": "Rotate"
+          },
+          {
+            "propertyName": "RotationSpeed"
+          },
+          {
+            "propertyName": "AngleOffset"
+          },
+          {
+            "propertyName": "isOnPath"
+          },
+          {
+            "propertyName": "NextNodeIndex"
+          },
+          {
+            "propertyName": "NextNodeX"
+          },
+          {
+            "propertyName": "NextNodeY"
+          },
+          {
+            "propertyName": "Speed"
+          },
+          {
+            "propertyName": "IsAtNode"
+          },
+          {
+            "propertyName": "NextNodeAngle"
+          }
+        ]
+      }
     }
   ],
   "eventsBasedObjects": []
